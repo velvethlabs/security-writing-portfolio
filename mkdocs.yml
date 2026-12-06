@@ -1,0 +1,11 @@
+site_name: Darian | Security Technical Writing
+site_url: https://velvethlabs.github.io/security-writing-portfolio/
+theme:
+  name: material
+nav:
+  - Inicio: index.md
+  - Write-ups: writeups/index.md
+  - Informes de vulnerabilidades: vulnerability-reports/index.md
+  - Análisis de incidentes: incident-analysis/index.md
+  - Guías: guides/index.md
+  - Plantillas: templates/index.md
